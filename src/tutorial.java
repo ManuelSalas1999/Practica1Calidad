@@ -3,12 +3,12 @@ public class tutorial {
 
 	public static void main(String[] args) {
 System.out.println("Hola 1commit");
-<<<<<<< HEAD
+//<<<<<<< HEAD
 System.out.println("commit 4 en main branch");
-=======
+//=======
 System.out.println("2 commit en rama1");
 System.out.println("commit 3 en rama 1");
->>>>>>> refs/heads/rama1
+//>>>>>>> refs/heads/rama1
 	}
 
 }
