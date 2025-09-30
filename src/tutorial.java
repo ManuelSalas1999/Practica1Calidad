@@ -10,6 +10,7 @@ System.out.println("2 commit en rama1");
 System.out.println("commit 3 en rama 1");
 //>>>>>>> refs/heads/rama1
 System.out.println("commit 5 en rama 2");
+System.out.println("commit 6 en rama 2");
 
 	}
 
